@@ -1,0 +1,1983 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='fbs_players_merged' inline='true' name='federated.092z1tl182azfv1d2pc9t040b8ci' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='fbs_players_merged' name='textscan.0nwitaz0irdp6v141lbrm0g72d4n'>
+            <connection class='textscan' directory='M:/ISA401/isa401_final_project/data/processed' filename='fbs_players_merged.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0nwitaz0irdp6v141lbrm0g72d4n' name='fbs_players_merged.csv' table='[fbs_players_merged#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='school' ordinal='0' />
+            <column datatype='string' name='conference' ordinal='1' />
+            <column datatype='string' name='name' ordinal='2' />
+            <column datatype='integer' name='year' ordinal='3' />
+            <column datatype='string' name='position' ordinal='4' />
+            <column datatype='integer' name='player_id' ordinal='5' />
+            <column datatype='string' name='match_method' ordinal='6' />
+            <column datatype='integer' name='season' ordinal='7' />
+            <column datatype='integer' name='height_in' ordinal='8' />
+            <column datatype='integer' name='weight_lbs' ordinal='9' />
+            <column datatype='string' name='hometown_city' ordinal='10' />
+            <column datatype='string' name='hometown_state' ordinal='11' />
+            <column datatype='string' name='hometown_country' ordinal='12' />
+            <column datatype='string' name='previous_school_1' ordinal='13' />
+            <column datatype='string' name='previous_school_2' ordinal='14' />
+            <column datatype='string' name='previous_school_3' ordinal='15' />
+            <column datatype='string' name='previous_school_4' ordinal='16' />
+            <column datatype='integer' name='receiving_longest_yards' ordinal='17' />
+            <column datatype='integer' name='receptions' ordinal='18' />
+            <column datatype='integer' name='receiving_touchdowns' ordinal='19' />
+            <column datatype='integer' name='receiving_yards' ordinal='20' />
+            <column datatype='real' name='receiving_yards_per_reception' ordinal='21' />
+            <column datatype='integer' name='rushing_carries' ordinal='22' />
+            <column datatype='integer' name='rushing_longest_yards' ordinal='23' />
+            <column datatype='integer' name='rushing_touchdowns' ordinal='24' />
+            <column datatype='integer' name='rushing_yards' ordinal='25' />
+            <column datatype='real' name='rushing_yards_per_carry' ordinal='26' />
+            <column datatype='integer' name='passes_defended' ordinal='27' />
+            <column datatype='integer' name='qb_hurries' ordinal='28' />
+            <column datatype='real' name='sacks' ordinal='29' />
+            <column datatype='integer' name='tackles_solo' ordinal='30' />
+            <column datatype='integer' name='defensive_touchdowns' ordinal='31' />
+            <column datatype='real' name='tackles_for_loss' ordinal='32' />
+            <column datatype='integer' name='tackles_total' ordinal='33' />
+            <column datatype='real' name='interceptions_yards_per_return' ordinal='34' />
+            <column datatype='integer' name='interceptions' ordinal='35' />
+            <column datatype='integer' name='interceptions_touchdowns' ordinal='36' />
+            <column datatype='integer' name='interceptions_yards' ordinal='37' />
+            <column datatype='real' name='punt_returns_yards_per_return' ordinal='38' />
+            <column datatype='integer' name='punt_returns_longest_yards' ordinal='39' />
+            <column datatype='integer' name='punt_returns' ordinal='40' />
+            <column datatype='integer' name='punt_returns_touchdowns' ordinal='41' />
+            <column datatype='integer' name='punt_returns_yards' ordinal='42' />
+            <column datatype='integer' name='passing_attempts' ordinal='43' />
+            <column datatype='integer' name='passing_completions' ordinal='44' />
+            <column datatype='integer' name='passing_interceptions' ordinal='45' />
+            <column datatype='real' name='completion_percent' ordinal='46' />
+            <column datatype='integer' name='passing_touchdowns' ordinal='47' />
+            <column datatype='integer' name='passing_yards' ordinal='48' />
+            <column datatype='real' name='passing_yards_per_attempt' ordinal='49' />
+            <column datatype='integer' name='field_goals_attempted' ordinal='50' />
+            <column datatype='integer' name='field_goals_made' ordinal='51' />
+            <column datatype='integer' name='field_goal_longest_yards' ordinal='52' />
+            <column datatype='real' name='field_goal_percent' ordinal='53' />
+            <column datatype='integer' name='kicking_points' ordinal='54' />
+            <column datatype='integer' name='extra_points_attempted' ordinal='55' />
+            <column datatype='integer' name='extra_points_made' ordinal='56' />
+            <column datatype='integer' name='punts_inside_20' ordinal='57' />
+            <column datatype='integer' name='punting_longest_yards' ordinal='58' />
+            <column datatype='integer' name='punts' ordinal='59' />
+            <column datatype='integer' name='punting_touchbacks' ordinal='60' />
+            <column datatype='integer' name='punting_yards' ordinal='61' />
+            <column datatype='real' name='punting_yards_per_punt' ordinal='62' />
+            <column datatype='real' name='kick_returns_yards_per_return' ordinal='63' />
+            <column datatype='integer' name='kick_returns_longest_yards' ordinal='64' />
+            <column datatype='integer' name='kick_returns' ordinal='65' />
+            <column datatype='integer' name='kick_returns_touchdowns' ordinal='66' />
+            <column datatype='integer' name='kick_returns_yards' ordinal='67' />
+            <column datatype='integer' name='fumbles' ordinal='68' />
+            <column datatype='integer' name='fumbles_lost' ordinal='69' />
+            <column datatype='integer' name='fumbles_recovered' ordinal='70' />
+            <column datatype='integer' name='hometown_geoid' ordinal='71' />
+            <column datatype='string' name='hometown_match_level' ordinal='72' />
+            <column datatype='string' name='hometown_place_type' ordinal='73' />
+            <column datatype='integer' name='hometown_population' ordinal='74' />
+            <column datatype='real' name='hometown_median_age' ordinal='75' />
+            <column datatype='real' name='hometown_pct_male' ordinal='76' />
+            <column datatype='real' name='hometown_pct_white' ordinal='77' />
+            <column datatype='real' name='hometown_pct_black' ordinal='78' />
+            <column datatype='real' name='hometown_pct_asian' ordinal='79' />
+            <column datatype='real' name='hometown_pct_hispanic' ordinal='80' />
+            <column datatype='real' name='hometown_pct_other_race' ordinal='81' />
+            <column datatype='integer' name='hometown_median_income' ordinal='82' />
+            <column datatype='string' name='hometown_median_income_censored' ordinal='83' />
+            <column datatype='real' name='hometown_poverty_rate' ordinal='84' />
+            <column datatype='real' name='hometown_bachelors_or_higher' ordinal='85' />
+            <column datatype='real' name='hometown_longitude' ordinal='86' />
+            <column datatype='real' name='hometown_latitude' ordinal='87' />
+            <column datatype='real' name='hometown_land_area_sqmi' ordinal='88' />
+            <column datatype='real' name='hometown_population_density' ordinal='89' />
+            <column datatype='integer' name='hometown_county_geoid' ordinal='90' />
+            <column datatype='string' name='hometown_county_name' ordinal='91' />
+            <column datatype='integer' name='hometown_county_population' ordinal='92' />
+            <column datatype='integer' name='hometown_county_median_income' ordinal='93' />
+            <column datatype='real' name='hometown_county_poverty_rate' ordinal='94' />
+            <column datatype='real' name='hometown_county_bachelors_or_higher' ordinal='95' />
+            <column datatype='real' name='hometown_county_population_density' ordinal='96' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>school</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[school]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>school</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>conference</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[conference]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>conference</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[name]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>position</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[position]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>position</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>player_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[player_id]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>player_id</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>match_method</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[match_method]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>match_method</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>height_in</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[height_in]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>height_in</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weight_lbs</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[weight_lbs]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>weight_lbs</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_city</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_city]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_city</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_state]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_state</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_country]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_country</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_school_1</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[previous_school_1]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>previous_school_1</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_school_2</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[previous_school_2]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>previous_school_2</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_school_3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[previous_school_3]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>previous_school_3</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>previous_school_4</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[previous_school_4]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>previous_school_4</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiving_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[receiving_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>receiving_longest_yards</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[receptions]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>receptions</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiving_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[receiving_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>receiving_touchdowns</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiving_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[receiving_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>receiving_yards</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>receiving_yards_per_reception</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[receiving_yards_per_reception]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>receiving_yards_per_reception</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rushing_carries</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rushing_carries]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>rushing_carries</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rushing_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rushing_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>rushing_longest_yards</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rushing_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rushing_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>rushing_touchdowns</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rushing_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rushing_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>rushing_yards</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rushing_yards_per_carry</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rushing_yards_per_carry]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>rushing_yards_per_carry</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passes_defended</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passes_defended]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passes_defended</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>qb_hurries</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[qb_hurries]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>qb_hurries</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sacks</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sacks]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>sacks</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tackles_solo</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tackles_solo]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>tackles_solo</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>defensive_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[defensive_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>defensive_touchdowns</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tackles_for_loss</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[tackles_for_loss]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>tackles_for_loss</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tackles_total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tackles_total]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>tackles_total</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interceptions_yards_per_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[interceptions_yards_per_return]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>interceptions_yards_per_return</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interceptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[interceptions]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>interceptions</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interceptions_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[interceptions_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>interceptions_touchdowns</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interceptions_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[interceptions_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>interceptions_yards</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punt_returns_yards_per_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[punt_returns_yards_per_return]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punt_returns_yards_per_return</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punt_returns_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punt_returns_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punt_returns_longest_yards</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punt_returns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punt_returns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punt_returns</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punt_returns_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punt_returns_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punt_returns_touchdowns</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punt_returns_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punt_returns_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punt_returns_yards</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_attempts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passing_attempts]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_attempts</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_completions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passing_completions]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_completions</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_interceptions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passing_interceptions]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_interceptions</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>completion_percent</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[completion_percent]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>completion_percent</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passing_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_touchdowns</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[passing_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_yards</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>passing_yards_per_attempt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[passing_yards_per_attempt]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>passing_yards_per_attempt</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>field_goals_attempted</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[field_goals_attempted]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>field_goals_attempted</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>field_goals_made</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[field_goals_made]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>field_goals_made</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>field_goal_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[field_goal_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>field_goal_longest_yards</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>field_goal_percent</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[field_goal_percent]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>field_goal_percent</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kicking_points</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[kicking_points]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kicking_points</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>extra_points_attempted</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[extra_points_attempted]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>extra_points_attempted</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>extra_points_made</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[extra_points_made]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>extra_points_made</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punts_inside_20</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punts_inside_20]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punts_inside_20</remote-alias>
+            <ordinal>57</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punting_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punting_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punting_longest_yards</remote-alias>
+            <ordinal>58</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punts]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punts</remote-alias>
+            <ordinal>59</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punting_touchbacks</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punting_touchbacks]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punting_touchbacks</remote-alias>
+            <ordinal>60</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punting_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[punting_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punting_yards</remote-alias>
+            <ordinal>61</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>punting_yards_per_punt</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[punting_yards_per_punt]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>punting_yards_per_punt</remote-alias>
+            <ordinal>62</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kick_returns_yards_per_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[kick_returns_yards_per_return]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kick_returns_yards_per_return</remote-alias>
+            <ordinal>63</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kick_returns_longest_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[kick_returns_longest_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kick_returns_longest_yards</remote-alias>
+            <ordinal>64</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kick_returns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[kick_returns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kick_returns</remote-alias>
+            <ordinal>65</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kick_returns_touchdowns</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[kick_returns_touchdowns]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kick_returns_touchdowns</remote-alias>
+            <ordinal>66</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>kick_returns_yards</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[kick_returns_yards]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>kick_returns_yards</remote-alias>
+            <ordinal>67</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fumbles</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fumbles]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>fumbles</remote-alias>
+            <ordinal>68</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fumbles_lost</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fumbles_lost]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>fumbles_lost</remote-alias>
+            <ordinal>69</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fumbles_recovered</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fumbles_recovered]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>fumbles_recovered</remote-alias>
+            <ordinal>70</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_geoid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_geoid]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_geoid</remote-alias>
+            <ordinal>71</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_match_level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_match_level]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_match_level</remote-alias>
+            <ordinal>72</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_place_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_place_type]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_place_type</remote-alias>
+            <ordinal>73</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_population]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_population</remote-alias>
+            <ordinal>74</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_median_age</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_median_age]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_median_age</remote-alias>
+            <ordinal>75</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_male</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_male]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_male</remote-alias>
+            <ordinal>76</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_white</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_white]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_white</remote-alias>
+            <ordinal>77</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_black</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_black]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_black</remote-alias>
+            <ordinal>78</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_asian</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_asian]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_asian</remote-alias>
+            <ordinal>79</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_hispanic</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_hispanic]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_hispanic</remote-alias>
+            <ordinal>80</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_pct_other_race</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_pct_other_race]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_pct_other_race</remote-alias>
+            <ordinal>81</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_median_income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_median_income]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_median_income</remote-alias>
+            <ordinal>82</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_median_income_censored</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_median_income_censored]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_median_income_censored</remote-alias>
+            <ordinal>83</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_poverty_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_poverty_rate]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_poverty_rate</remote-alias>
+            <ordinal>84</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_bachelors_or_higher</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_bachelors_or_higher]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_bachelors_or_higher</remote-alias>
+            <ordinal>85</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_longitude]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_longitude</remote-alias>
+            <ordinal>86</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_latitude]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_latitude</remote-alias>
+            <ordinal>87</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_land_area_sqmi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_land_area_sqmi]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_land_area_sqmi</remote-alias>
+            <ordinal>88</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_population_density</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_population_density]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_population_density</remote-alias>
+            <ordinal>89</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_geoid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_county_geoid]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_geoid</remote-alias>
+            <ordinal>90</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hometown_county_name]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_name</remote-alias>
+            <ordinal>91</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_county_population]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_population</remote-alias>
+            <ordinal>92</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_median_income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hometown_county_median_income]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_median_income</remote-alias>
+            <ordinal>93</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_poverty_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_county_poverty_rate]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_poverty_rate</remote-alias>
+            <ordinal>94</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_bachelors_or_higher</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_county_bachelors_or_higher]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_bachelors_or_higher</remote-alias>
+            <ordinal>95</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hometown_county_population_density</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hometown_county_population_density]</local-name>
+            <parent-name>[fbs_players_merged.csv]</parent-name>
+            <remote-alias>hometown_county_population_density</remote-alias>
+            <ordinal>96</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='FBS Players per 100k' datatype='real' name='[Calculation_0976369984405504]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF MIN([hometown_county_population]) &gt; 0 THEN&#13;&#10;    COUNT([name]) * 100000.0&#13;&#10;    / MIN([hometown_county_population])&#13;&#10;END' />
+      </column>
+      <column caption='fbs_players_merged.csv' datatype='table' name='[__tableau_internal_object_id__].[fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4]' role='measure' type='quantitative' />
+      <column caption='Completion Percent' datatype='real' name='[completion_percent]' role='measure' type='quantitative' />
+      <column caption='Conference' datatype='string' name='[conference]' role='dimension' type='nominal' />
+      <column caption='Defensive Touchdowns' datatype='integer' name='[defensive_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Extra Points Attempted' datatype='integer' name='[extra_points_attempted]' role='measure' type='quantitative' />
+      <column caption='Extra Points Made' datatype='integer' name='[extra_points_made]' role='measure' type='quantitative' />
+      <column caption='Field Goal Longest Yards' datatype='integer' name='[field_goal_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Field Goal Percent' datatype='real' name='[field_goal_percent]' role='measure' type='quantitative' />
+      <column caption='Field Goals Attempted' datatype='integer' name='[field_goals_attempted]' role='measure' type='quantitative' />
+      <column caption='Field Goals Made' datatype='integer' name='[field_goals_made]' role='measure' type='quantitative' />
+      <column caption='Fumbles' datatype='integer' name='[fumbles]' role='measure' type='quantitative' />
+      <column caption='Fumbles Lost' datatype='integer' name='[fumbles_lost]' role='measure' type='quantitative' />
+      <column caption='Fumbles Recovered' datatype='integer' name='[fumbles_recovered]' role='measure' type='quantitative' />
+      <column caption='Height In' datatype='integer' name='[height_in]' role='measure' type='quantitative' />
+      <column caption='Hometown Bachelors Or Higher' datatype='real' name='[hometown_bachelors_or_higher]' role='measure' type='quantitative' />
+      <column caption='Hometown City' datatype='string' name='[hometown_city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Hometown Country' datatype='string' name='[hometown_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Hometown County Bachelors Or Higher' datatype='real' name='[hometown_county_bachelors_or_higher]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Hometown County Geoid' datatype='integer' name='[hometown_county_geoid]' role='dimension' type='ordinal' />
+      <column caption='Hometown County Median Income' datatype='integer' name='[hometown_county_median_income]' role='measure' type='quantitative' />
+      <column caption='Hometown County Name' datatype='string' name='[hometown_county_name]' role='dimension' semantic-role='[County].[Name]' type='nominal' />
+      <column caption='Hometown County Population' datatype='integer' name='[hometown_county_population]' role='measure' type='quantitative' />
+      <column caption='Hometown County Population Density' datatype='real' name='[hometown_county_population_density]' role='measure' type='quantitative' />
+      <column caption='Hometown County Poverty Rate' datatype='real' name='[hometown_county_poverty_rate]' role='measure' type='quantitative' />
+      <column caption='Hometown Geoid' datatype='integer' name='[hometown_geoid]' role='measure' type='quantitative' />
+      <column caption='Hometown Land Area Sqmi' datatype='real' name='[hometown_land_area_sqmi]' role='measure' type='quantitative' />
+      <column aggregation='Avg' caption='Hometown Latitude' datatype='real' name='[hometown_latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' caption='Hometown Longitude' datatype='real' name='[hometown_longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Hometown Match Level' datatype='string' name='[hometown_match_level]' role='dimension' type='nominal' />
+      <column caption='Hometown Median Age' datatype='real' name='[hometown_median_age]' role='measure' type='quantitative' />
+      <column caption='Hometown Median Income' datatype='integer' name='[hometown_median_income]' role='measure' type='quantitative' />
+      <column caption='Hometown Median Income Censored' datatype='string' name='[hometown_median_income_censored]' role='dimension' type='nominal' />
+      <column caption='Hometown Pct Asian' datatype='real' name='[hometown_pct_asian]' role='measure' type='quantitative' />
+      <column caption='Hometown Pct Black' datatype='real' name='[hometown_pct_black]' role='measure' type='quantitative' />
+      <column caption='Hometown Pct Hispanic' datatype='real' name='[hometown_pct_hispanic]' role='measure' type='quantitative' />
+      <column caption='Hometown Pct Male' datatype='real' name='[hometown_pct_male]' role='measure' type='quantitative' />
+      <column caption='Hometown Pct Other Race' datatype='real' name='[hometown_pct_other_race]' role='measure' type='quantitative' />
+      <column caption='Hometown Pct White' datatype='real' name='[hometown_pct_white]' role='measure' type='quantitative' />
+      <column caption='Hometown Place Type' datatype='string' name='[hometown_place_type]' role='dimension' type='nominal' />
+      <column caption='Hometown Population' datatype='integer' name='[hometown_population]' role='measure' type='quantitative' />
+      <column caption='Hometown Population Density' datatype='real' name='[hometown_population_density]' role='measure' type='quantitative' />
+      <column caption='Hometown Poverty Rate' datatype='real' name='[hometown_poverty_rate]' role='measure' type='quantitative' />
+      <column caption='Hometown State' datatype='string' name='[hometown_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Interceptions' datatype='integer' name='[interceptions]' role='measure' type='quantitative' />
+      <column caption='Interceptions Touchdowns' datatype='integer' name='[interceptions_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Interceptions Yards' datatype='integer' name='[interceptions_yards]' role='measure' type='quantitative' />
+      <column caption='Interceptions Yards Per Return' datatype='real' name='[interceptions_yards_per_return]' role='measure' type='quantitative' />
+      <column caption='Kick Returns' datatype='integer' name='[kick_returns]' role='measure' type='quantitative' />
+      <column caption='Kick Returns Longest Yards' datatype='integer' name='[kick_returns_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Kick Returns Touchdowns' datatype='integer' name='[kick_returns_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Kick Returns Yards' datatype='integer' name='[kick_returns_yards]' role='measure' type='quantitative' />
+      <column caption='Kick Returns Yards Per Return' datatype='real' name='[kick_returns_yards_per_return]' role='measure' type='quantitative' />
+      <column caption='Kicking Points' datatype='integer' name='[kicking_points]' role='measure' type='quantitative' />
+      <column caption='Match Method' datatype='string' name='[match_method]' role='dimension' type='nominal' />
+      <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+      <column caption='Passes Defended' datatype='integer' name='[passes_defended]' role='measure' type='quantitative' />
+      <column caption='Passing Attempts' datatype='integer' name='[passing_attempts]' role='measure' type='quantitative' />
+      <column caption='Passing Completions' datatype='integer' name='[passing_completions]' role='measure' type='quantitative' />
+      <column caption='Passing Interceptions' datatype='integer' name='[passing_interceptions]' role='measure' type='quantitative' />
+      <column caption='Passing Touchdowns' datatype='integer' name='[passing_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Passing Yards' datatype='integer' name='[passing_yards]' role='measure' type='quantitative' />
+      <column caption='Passing Yards Per Attempt' datatype='real' name='[passing_yards_per_attempt]' role='measure' type='quantitative' />
+      <column caption='Player Id' datatype='integer' name='[player_id]' role='dimension' type='ordinal' />
+      <column caption='Position' datatype='string' name='[position]' role='dimension' type='nominal' />
+      <column caption='Previous School 1' datatype='string' name='[previous_school_1]' role='dimension' type='nominal' />
+      <column caption='Previous School 2' datatype='string' name='[previous_school_2]' role='dimension' type='nominal' />
+      <column caption='Previous School 3' datatype='string' name='[previous_school_3]' role='dimension' type='nominal' />
+      <column caption='Previous School 4' datatype='string' name='[previous_school_4]' role='dimension' type='nominal' />
+      <column caption='Punt Returns' datatype='integer' name='[punt_returns]' role='measure' type='quantitative' />
+      <column caption='Punt Returns Longest Yards' datatype='integer' name='[punt_returns_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Punt Returns Touchdowns' datatype='integer' name='[punt_returns_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Punt Returns Yards' datatype='integer' name='[punt_returns_yards]' role='measure' type='quantitative' />
+      <column caption='Punt Returns Yards Per Return' datatype='real' name='[punt_returns_yards_per_return]' role='measure' type='quantitative' />
+      <column caption='Punting Longest Yards' datatype='integer' name='[punting_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Punting Touchbacks' datatype='integer' name='[punting_touchbacks]' role='measure' type='quantitative' />
+      <column caption='Punting Yards' datatype='integer' name='[punting_yards]' role='measure' type='quantitative' />
+      <column caption='Punting Yards Per Punt' datatype='real' name='[punting_yards_per_punt]' role='measure' type='quantitative' />
+      <column caption='Punts' datatype='integer' name='[punts]' role='measure' type='quantitative' />
+      <column caption='Punts Inside 20' datatype='integer' name='[punts_inside_20]' role='measure' type='quantitative' />
+      <column caption='Qb Hurries' datatype='integer' name='[qb_hurries]' role='measure' type='quantitative' />
+      <column caption='Receiving Longest Yards' datatype='integer' name='[receiving_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Receiving Touchdowns' datatype='integer' name='[receiving_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Receiving Yards' datatype='integer' name='[receiving_yards]' role='measure' type='quantitative' />
+      <column caption='Receiving Yards Per Reception' datatype='real' name='[receiving_yards_per_reception]' role='measure' type='quantitative' />
+      <column caption='Receptions' datatype='integer' name='[receptions]' role='measure' type='quantitative' />
+      <column caption='Rushing Carries' datatype='integer' name='[rushing_carries]' role='measure' type='quantitative' />
+      <column caption='Rushing Longest Yards' datatype='integer' name='[rushing_longest_yards]' role='measure' type='quantitative' />
+      <column caption='Rushing Touchdowns' datatype='integer' name='[rushing_touchdowns]' role='measure' type='quantitative' />
+      <column caption='Rushing Yards' datatype='integer' name='[rushing_yards]' role='measure' type='quantitative' />
+      <column caption='Rushing Yards Per Carry' datatype='real' name='[rushing_yards_per_carry]' role='measure' type='quantitative' />
+      <column caption='Sacks' datatype='real' name='[sacks]' role='measure' type='quantitative' />
+      <column caption='School' datatype='string' name='[school]' role='dimension' type='nominal' />
+      <column caption='Season' datatype='integer' name='[season]' role='measure' type='quantitative' />
+      <column caption='Tackles For Loss' datatype='real' name='[tackles_for_loss]' role='measure' type='quantitative' />
+      <column caption='Tackles Solo' datatype='integer' name='[tackles_solo]' role='measure' type='quantitative' />
+      <column caption='Tackles Total' datatype='integer' name='[tackles_total]' role='measure' type='quantitative' />
+      <column caption='Weight Lbs' datatype='integer' name='[weight_lbs]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fbs_players_merged.csv' id='fbs_players_merged.csv_B00CEA5AEFD44E46B637804B541C3EC4'>
+            <properties context=''>
+              <relation connection='textscan.0nwitaz0irdp6v141lbrm0g72d4n' name='fbs_players_merged.csv' table='[fbs_players_merged#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='school' ordinal='0' />
+                  <column datatype='string' name='conference' ordinal='1' />
+                  <column datatype='string' name='name' ordinal='2' />
+                  <column datatype='integer' name='year' ordinal='3' />
+                  <column datatype='string' name='position' ordinal='4' />
+                  <column datatype='integer' name='player_id' ordinal='5' />
+                  <column datatype='string' name='match_method' ordinal='6' />
+                  <column datatype='integer' name='season' ordinal='7' />
+                  <column datatype='integer' name='height_in' ordinal='8' />
+                  <column datatype='integer' name='weight_lbs' ordinal='9' />
+                  <column datatype='string' name='hometown_city' ordinal='10' />
+                  <column datatype='string' name='hometown_state' ordinal='11' />
+                  <column datatype='string' name='hometown_country' ordinal='12' />
+                  <column datatype='string' name='previous_school_1' ordinal='13' />
+                  <column datatype='string' name='previous_school_2' ordinal='14' />
+                  <column datatype='string' name='previous_school_3' ordinal='15' />
+                  <column datatype='string' name='previous_school_4' ordinal='16' />
+                  <column datatype='integer' name='receiving_longest_yards' ordinal='17' />
+                  <column datatype='integer' name='receptions' ordinal='18' />
+                  <column datatype='integer' name='receiving_touchdowns' ordinal='19' />
+                  <column datatype='integer' name='receiving_yards' ordinal='20' />
+                  <column datatype='real' name='receiving_yards_per_reception' ordinal='21' />
+                  <column datatype='integer' name='rushing_carries' ordinal='22' />
+                  <column datatype='integer' name='rushing_longest_yards' ordinal='23' />
+                  <column datatype='integer' name='rushing_touchdowns' ordinal='24' />
+                  <column datatype='integer' name='rushing_yards' ordinal='25' />
+                  <column datatype='real' name='rushing_yards_per_carry' ordinal='26' />
+                  <column datatype='integer' name='passes_defended' ordinal='27' />
+                  <column datatype='integer' name='qb_hurries' ordinal='28' />
+                  <column datatype='real' name='sacks' ordinal='29' />
+                  <column datatype='integer' name='tackles_solo' ordinal='30' />
+                  <column datatype='integer' name='defensive_touchdowns' ordinal='31' />
+                  <column datatype='real' name='tackles_for_loss' ordinal='32' />
+                  <column datatype='integer' name='tackles_total' ordinal='33' />
+                  <column datatype='real' name='interceptions_yards_per_return' ordinal='34' />
+                  <column datatype='integer' name='interceptions' ordinal='35' />
+                  <column datatype='integer' name='interceptions_touchdowns' ordinal='36' />
+                  <column datatype='integer' name='interceptions_yards' ordinal='37' />
+                  <column datatype='real' name='punt_returns_yards_per_return' ordinal='38' />
+                  <column datatype='integer' name='punt_returns_longest_yards' ordinal='39' />
+                  <column datatype='integer' name='punt_returns' ordinal='40' />
+                  <column datatype='integer' name='punt_returns_touchdowns' ordinal='41' />
+                  <column datatype='integer' name='punt_returns_yards' ordinal='42' />
+                  <column datatype='integer' name='passing_attempts' ordinal='43' />
+                  <column datatype='integer' name='passing_completions' ordinal='44' />
+                  <column datatype='integer' name='passing_interceptions' ordinal='45' />
+                  <column datatype='real' name='completion_percent' ordinal='46' />
+                  <column datatype='integer' name='passing_touchdowns' ordinal='47' />
+                  <column datatype='integer' name='passing_yards' ordinal='48' />
+                  <column datatype='real' name='passing_yards_per_attempt' ordinal='49' />
+                  <column datatype='integer' name='field_goals_attempted' ordinal='50' />
+                  <column datatype='integer' name='field_goals_made' ordinal='51' />
+                  <column datatype='integer' name='field_goal_longest_yards' ordinal='52' />
+                  <column datatype='real' name='field_goal_percent' ordinal='53' />
+                  <column datatype='integer' name='kicking_points' ordinal='54' />
+                  <column datatype='integer' name='extra_points_attempted' ordinal='55' />
+                  <column datatype='integer' name='extra_points_made' ordinal='56' />
+                  <column datatype='integer' name='punts_inside_20' ordinal='57' />
+                  <column datatype='integer' name='punting_longest_yards' ordinal='58' />
+                  <column datatype='integer' name='punts' ordinal='59' />
+                  <column datatype='integer' name='punting_touchbacks' ordinal='60' />
+                  <column datatype='integer' name='punting_yards' ordinal='61' />
+                  <column datatype='real' name='punting_yards_per_punt' ordinal='62' />
+                  <column datatype='real' name='kick_returns_yards_per_return' ordinal='63' />
+                  <column datatype='integer' name='kick_returns_longest_yards' ordinal='64' />
+                  <column datatype='integer' name='kick_returns' ordinal='65' />
+                  <column datatype='integer' name='kick_returns_touchdowns' ordinal='66' />
+                  <column datatype='integer' name='kick_returns_yards' ordinal='67' />
+                  <column datatype='integer' name='fumbles' ordinal='68' />
+                  <column datatype='integer' name='fumbles_lost' ordinal='69' />
+                  <column datatype='integer' name='fumbles_recovered' ordinal='70' />
+                  <column datatype='integer' name='hometown_geoid' ordinal='71' />
+                  <column datatype='string' name='hometown_match_level' ordinal='72' />
+                  <column datatype='string' name='hometown_place_type' ordinal='73' />
+                  <column datatype='integer' name='hometown_population' ordinal='74' />
+                  <column datatype='real' name='hometown_median_age' ordinal='75' />
+                  <column datatype='real' name='hometown_pct_male' ordinal='76' />
+                  <column datatype='real' name='hometown_pct_white' ordinal='77' />
+                  <column datatype='real' name='hometown_pct_black' ordinal='78' />
+                  <column datatype='real' name='hometown_pct_asian' ordinal='79' />
+                  <column datatype='real' name='hometown_pct_hispanic' ordinal='80' />
+                  <column datatype='real' name='hometown_pct_other_race' ordinal='81' />
+                  <column datatype='integer' name='hometown_median_income' ordinal='82' />
+                  <column datatype='string' name='hometown_median_income_censored' ordinal='83' />
+                  <column datatype='real' name='hometown_poverty_rate' ordinal='84' />
+                  <column datatype='real' name='hometown_bachelors_or_higher' ordinal='85' />
+                  <column datatype='real' name='hometown_longitude' ordinal='86' />
+                  <column datatype='real' name='hometown_latitude' ordinal='87' />
+                  <column datatype='real' name='hometown_land_area_sqmi' ordinal='88' />
+                  <column datatype='real' name='hometown_population_density' ordinal='89' />
+                  <column datatype='integer' name='hometown_county_geoid' ordinal='90' />
+                  <column datatype='string' name='hometown_county_name' ordinal='91' />
+                  <column datatype='integer' name='hometown_county_population' ordinal='92' />
+                  <column datatype='integer' name='hometown_county_median_income' ordinal='93' />
+                  <column datatype='real' name='hometown_county_poverty_rate' ordinal='94' />
+                  <column datatype='real' name='hometown_county_bachelors_or_higher' ordinal='95' />
+                  <column datatype='real' name='hometown_county_population_density' ordinal='96' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='County Income vs FBS Production'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000'>County Income vs. FBS Player Production per Capita</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fbs_players_merged' name='federated.092z1tl182azfv1d2pc9t040b8ci' />
+          </datasources>
+          <datasource-dependencies datasource='federated.092z1tl182azfv1d2pc9t040b8ci'>
+            <column caption='FBS Players per 100k' datatype='real' name='[Calculation_0976369984405504]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF MIN([hometown_county_population]) &gt; 0 THEN&#13;&#10;    COUNT([name]) * 100000.0&#13;&#10;    / MIN([hometown_county_population])&#13;&#10;END' />
+            </column>
+            <column-instance column='[hometown_county_name]' derivation='Attribute' name='[attr:hometown_county_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hometown_county_median_income]' derivation='Avg' name='[avg:hometown_county_median_income:qk]' pivot='key' type='quantitative' />
+            <column aggregation='Sum' caption='Hometown County Geoid' datatype='integer' name='[hometown_county_geoid]' role='dimension' type='ordinal' />
+            <column caption='Hometown County Median Income' datatype='integer' name='[hometown_county_median_income]' role='measure' type='quantitative' />
+            <column caption='Hometown County Name' datatype='string' name='[hometown_county_name]' role='dimension' semantic-role='[County].[Name]' type='nominal' />
+            <column caption='Hometown County Population' datatype='integer' name='[hometown_county_population]' role='measure' type='quantitative' />
+            <column-instance column='[hometown_county_population]' derivation='Min' name='[min:hometown_county_population:qk]' pivot='key' type='quantitative' />
+            <column caption='Name' datatype='string' name='[name]' role='dimension' type='nominal' />
+            <column-instance column='[hometown_county_geoid]' derivation='None' name='[none:hometown_county_geoid:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_0976369984405504]' derivation='User' name='[usr:Calculation_0976369984405504:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.092z1tl182azfv1d2pc9t040b8ci].[min:hometown_county_population:qk]' included-values='in-range'>
+            <min>10000</min>
+          </filter>
+          <slices>
+            <column>[federated.092z1tl182azfv1d2pc9t040b8ci].[min:hometown_county_population:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.092z1tl182azfv1d2pc9t040b8ci].[avg:hometown_county_median_income:qk]' scope='cols' value='County Median Household Income ($)' />
+            <format attr='title' class='0' field='[federated.092z1tl182azfv1d2pc9t040b8ci].[usr:Calculation_0976369984405504:qk]' scope='rows' value='FBS Players per 100,000 County Residents' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.092z1tl182azfv1d2pc9t040b8ci].[avg:hometown_county_median_income:qk]' value='c&quot;$&quot;#,##0,K;(&quot;$&quot;#,##0,K)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <lod column='[federated.092z1tl182azfv1d2pc9t040b8ci].[none:hometown_county_geoid:ok]' />
+              <tooltip column='[federated.092z1tl182azfv1d2pc9t040b8ci].[attr:hometown_county_name:nk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.53773480653762817' />
+                <format attr='mark-transparency' value='129' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.092z1tl182azfv1d2pc9t040b8ci].[usr:Calculation_0976369984405504:qk]</rows>
+        <cols>[federated.092z1tl182azfv1d2pc9t040b8ci].[avg:hometown_county_median_income:qk]</cols>
+      </table>
+      <simple-id uuid='{420F9CF8-A9A5-4D03-812A-501746468B47}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='County Income vs FBS Production'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.092z1tl182azfv1d2pc9t040b8ci].[none:hometown_county_geoid:ok]</field>
+            <field>[federated.092z1tl182azfv1d2pc9t040b8ci].[none:hometown_county_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{31E9CA87-2B3F-49AF-BF47-B60C4A111F7E}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='County Income vs FBS Production' width='192'>
+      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
+      NcCT/9p3cutyxIjV/NwAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
