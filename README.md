@@ -18,10 +18,6 @@ ISA 401 Final Project, Fall 2026, Team 6, Section B
 | Peter Franz | [ ] | https://franzp227.github.io/portfolio/ |
 | Dalton Kane | [ ] | https://djthork.github.io/portfolio/ |
 
-Each member adds this project to their own portfolio site, in their own words, with a link
-back to this repository and the dashboard, and updates the Skills section of their portfolio
-and of their `business_intelligence` README with skills they used in this project.
-
 ## The Question
 
 Which U.S. communities produce the most FBS players per capita, and which community characteristics (income, population density, education, poverty rate, etc.) best explain the differences?
