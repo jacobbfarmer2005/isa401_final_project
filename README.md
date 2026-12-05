@@ -14,9 +14,9 @@ ISA 401 Final Project, Fall 2026, Team 6, Section B
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| Jacob Farmer | Team Roster Scraping, Data Cleaning, Data Merge, Data Validation, Technical Overview | https://jacobbfarmer2005.github.io/portfolio/ |
-| Peter Franz | US Census Bureau (ACS/TIGER) API Scraping, Tableau Calculated Fields, Data Visualizations, Non-Tableau Slide-Design | https://franzp227.github.io/portfolio/ |
-| Dalton Kane | [ ] | https://djthork.github.io/portfolio/ |
+| Jacob Farmer | Team Roster Scraping, Data Cleaning, Data Merge, Data Validation, Technical Overview & Video, Data Visualizations | https://jacobbfarmer2005.github.io/portfolio/ |
+| Peter Franz | US Census Bureau (ACS/TIGER) API Scraping, Tableau Calculated Fields, Data Visualizations, Slide-Design | https://franzp227.github.io/portfolio/ |
+| Dalton Kane | Collegefootballdata.com API, Data Visualizations | https://djthork.github.io/portfolio/ |
 
 ## The Question
 
