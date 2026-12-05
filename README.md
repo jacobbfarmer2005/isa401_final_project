@@ -6,7 +6,7 @@ ISA 401 Final Project, Fall 2026, Team 6, Section B
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public or Power BI) | [NCAA Recruitment: Mapped] |
+| Dashboard (Tableau Public or Power BI) | https://public.tableau.com:9443/views/group6_final_presentation/Presentation?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link |
 | Recorded technical presentation (YouTube, unlisted) | https://youtu.be/YiuSacWfJGo |
 | This repository | https://github.com/jacobbfarmer2005/isa401_final_project |
 
