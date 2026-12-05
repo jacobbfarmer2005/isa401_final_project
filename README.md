@@ -20,7 +20,7 @@ ISA 401 Final Project, Fall 2026, Team 6, Section B
 
 ## The Question
 
-Which U.S. communities produce the most FBS players per capita, and which community characteristics (income, population density, education, poverty rate, etc.) best explain the differences?
+How do geography and community characteristics relate to the production, recruitment, and on-field performance of NCAA Division I FBS football players?
 
 We are interested in how player development is concentrated across the country with NIL contributions impacting university athletics and recruitment. Unlike existing recruiting rankings our analysis combines scraped rosters for every FBS team with Census demographics to measure talent production at the community level, gaining a more holistic view of player development and its potential causes.
 
