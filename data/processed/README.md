@@ -1,6 +1,4 @@
-Cleaned and merged files written by markdowns/02 to 04.
-
-***Data Dictonary for fbs_players_merged.csv***
+***Data Dictionary***
 
 | Variable name | Data type | Description |
 |---|---|---|
